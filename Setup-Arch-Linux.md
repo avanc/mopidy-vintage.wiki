@@ -27,7 +27,7 @@ For easier network configuration also from Windows, the actual netctl configurat
     After= ... local-fs.target
     Requires= ... local-fs.target
   
-## Installing packages Arch User Repository (aur)
+## Installing packages from Arch User Repository
 
 
 
