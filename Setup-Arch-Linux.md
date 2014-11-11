@@ -28,6 +28,14 @@ For easier network configuration also from Windows, the actual netctl configurat
     Requires= ... local-fs.target
   
 ## Installing packages from Arch User Repository
+Every user can upload packages to the Arch User Repository (AUR). To install a package, download the corresponding Tar, extract the archive and run _makepkg_:
 
+    wget https://aur.archlinux.org/packages/mo/mopidy/mopidy.tar.gz
+    tar -xvzf mopidy.tar.gz
+    cd mopidy
+    makepkg -cs
 
+Note that this should be executed as normal user and not root! The created package can be install using pacman:
+
+    pacman -U mopidy-0.19.0.tar.bz2
 
