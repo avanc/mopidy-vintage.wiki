@@ -5,4 +5,5 @@
 * [Setup Mopidy](Mopidy)
 * [Setup Mopidy Extensions](Mopidy Extensions)
 
-### Raspberry Pi
+### [Hardware](Hardware)
+* [Raspberry Pi](Raspberry Pi)
