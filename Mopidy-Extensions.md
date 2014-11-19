@@ -13,6 +13,7 @@ Patch needed from current version: https://github.com/hechtus/mopidy-radio-de/co
 ## mopidy-tpa2016d2
 mopidy-tpa2016d2 is a mixer extension to control the TPA2016D2 amplifier chip using I2c. [adafruit](http://www.adafruit.com) provides a nice [ready-to-use board](https://learn.adafruit.com/adafruit-tpa2016-2-8w-agc-stereo-audio-amplifier) with this chip.
 
-Add group i2c
-Add udev rule for /dev/i2c
+Install it from AUR: https://aur.archlinux.org/packages/mopidy-tpa2016d2-git/
+
+## mopidy-rotaryencoder
 
