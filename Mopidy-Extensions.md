@@ -16,4 +16,4 @@ mopidy-tpa2016d2 is a mixer extension to control the TPA2016D2 amplifier chip us
 Install it from AUR: https://aur.archlinux.org/packages/mopidy-tpa2016d2-git/
 
 ## mopidy-rotaryencoder
-
+Dependency: https://aur.archlinux.org/packages/python2-evdev/
