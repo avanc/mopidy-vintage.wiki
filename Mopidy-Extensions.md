@@ -17,3 +17,9 @@ Install it from AUR: https://aur.archlinux.org/packages/mopidy-tpa2016d2-git/
 
 ## mopidy-rotaryencoder
 Dependency: https://aur.archlinux.org/packages/python2-evdev/
+
+To get correct device:
+
+    cat /proc/bus/input/devices
+    /dev/input/by-path
+
