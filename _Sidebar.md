@@ -7,3 +7,4 @@
 
 ### [Hardware](Hardware)
 * [Raspberry Pi](Raspberry Pi)
+* [Rotary Encoder](Rotary Encoder)
