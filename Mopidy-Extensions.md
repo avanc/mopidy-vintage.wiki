@@ -16,7 +16,8 @@ mopidy-tpa2016d2 is a mixer extension to control the TPA2016D2 amplifier chip us
 Install it from AUR: https://aur.archlinux.org/packages/mopidy-tpa2016d2-git/
 
 ## mopidy-headless
-Dependency: https://aur.archlinux.org/packages/python2-evdev/
+
+Install it from AUR: https://aur.archlinux.org/packages/mopidy-headless-git/
 
 To get correct device and key/axes, use evtest.
 Make sure to have access rights for files in `/dev/input/`.
