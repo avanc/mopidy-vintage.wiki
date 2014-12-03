@@ -13,6 +13,9 @@ or as user space driver using uinput:
 
 ## Additional Information
 
+http://sourceforge.net/p/raspberry-gpio-python/wiki/Home/ (RPi.GPIO Python Module)
+
+
 ### Kernel Build:
 * https://github.com/notro/rpi-source/wiki
 * https://github.com/notro/rpi-source/wiki/Examples-on-how-to-build-various-modules
