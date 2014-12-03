@@ -1,3 +1,6 @@
+https://github.com/avanc/rotary-encoder
+
+
 The rotary encoder connected via GPIOs should register as input device (EV_REL).
 The GPIOs should be selected carefully:
 * https://projects.drogon.net/raspberry-pi/wiringpi/special-pin-functions/
