@@ -1,3 +1,6 @@
+# Hardware
+* ALPS EC20A1824401
+
 https://github.com/avanc/rotary-encoder
 
 
