@@ -2,6 +2,7 @@
 * ALPS EC20A1824401
 
 https://github.com/avanc/rotary-encoder
+https://aur.archlinux.org/packages/rotary-encoder-git/
 
 
 The rotary encoder connected via GPIOs should register as input device (EV_REL).
