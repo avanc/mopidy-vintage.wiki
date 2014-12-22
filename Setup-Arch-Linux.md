@@ -47,3 +47,8 @@ arch=(i686 x86_64 armv6h)
 
 Add udev rule:
 https://blog.debiania.in.ua/posts/2013-03-24-automounting-with-udev-and-pmount.html
+
+Test rule:
+udevadm control --reload-rules
+
+pacman -S dosfstools for troubleshooting
