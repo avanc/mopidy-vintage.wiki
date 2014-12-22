@@ -39,3 +39,8 @@ Note that this should be executed as normal user and not root! The created packa
 
     pacman -U mopidy-0.19.0.tar.bz2
 
+
+# Mounting USB-Sticks automatically
+https://aur.archlinux.org/packages/pmount/
+Add armv6h to arch in PKBUILD:
+arch=(i686 x86_64 armv6h)
