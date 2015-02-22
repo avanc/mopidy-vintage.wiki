@@ -10,3 +10,4 @@
 ### [Hardware](Hardware)
 * [Raspberry Pi](Raspberry Pi)
 * [Rotary Encoder](Rotary Encoder)
+* [Switchable Power Supply](Switchable Power Supply)
