@@ -1,0 +1,1 @@
+To swithc the power for the Raspberry Pi on/off, a p-channel FET (e.g. [NDP6020P](https://solarbotics.com/download.php?file=2205)) shall be used.
