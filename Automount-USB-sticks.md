@@ -3,7 +3,7 @@ For automounting USB sticks, the blog post at https://blog.debiania.in.ua/posts/
 # Setting up
 Install pmount
 
-Write udev rule (/etc/udec/rules.d/usbstick.rules):
+Write udev rule (/etc/udev/rules.d/usbstick.rules):
 
     ACTION=="add", KERNEL=="sd[a-z][0-9]", TAG+="systemd", ENV{SYSTEMD_WANTS}="usbstick-handler@%k"
 
